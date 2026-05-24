@@ -1,0 +1,17 @@
+# 配置文件（包含 API Key）
+config.yaml
+
+# 日志文件
+monitor.log
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest 缓存
+.pytest_cache/
+
+# 测试输出
+test_output/

@@ -1,0 +1,32 @@
+# config.yaml
+# AI API 配置
+ai:
+  provider: "deepseek"  # 可选: deepseek, openai, 通义千问, moonshot, ollama, 其他兼容OpenAI格式的API
+  api_key: "your-api-key-here"  # 替换为你的 API Key
+  model: "deepseek-chat"  # 各平台模型名称不同，见 README
+  base_url: "https://api.deepseek.com"  # 各平台地址不同，见 README
+
+# 筛选标准 - 根据你的技术兴趣配置
+filter:
+  interests:
+    - "Python"
+    - "AI/LLM"
+    - "Web开发"
+    - "自动化工具"
+    - "开源项目"
+    # 添加你感兴趣的技术领域，例如：
+    # - "Rust"
+    # - "React"
+    # - "机器学习"
+    # - "DevOps"
+  min_stars: 100
+
+# 输出配置
+output:
+  path: "./github简报"  # 修改为你想保存的目录
+  filename_format: "YYYY.MM.DDgithub简报.md"
+
+# 日志配置
+logging:
+  level: "INFO"
+  file: "monitor.log"

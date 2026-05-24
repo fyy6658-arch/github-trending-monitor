@@ -1,0 +1,18 @@
+# config_test.yaml
+deepseek:
+  api_key: "test-key"
+  model: "deepseek-chat"
+  base_url: "https://api.deepseek.com"
+
+filter:
+  interests:
+    - "Python"
+    - "测试"
+
+output:
+  path: "./test_output"
+  filename_format: "YYYY.MM.DDgithub简报.md"
+
+logging:
+  level: "DEBUG"
+  file: "test.log"
